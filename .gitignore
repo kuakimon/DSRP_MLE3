@@ -3,7 +3,7 @@ data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
-models/*
+# models/*
 !smodels/.gitkeep
 data/logs/*
 !data/logs/.gitkeep
