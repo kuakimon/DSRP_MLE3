@@ -9,7 +9,7 @@ data/logs/*
 !data/logs/.gitkeep
 
 # MLflow
-# mlruns/*
+mlruns/*
 !mlruns/.gitkeep
 
 # Python
